@@ -5,7 +5,7 @@
 * For Experience Editor add "Make Prefab" button to placeholder wrapper too
     * This would grab everything in that placeholder
 * Add option "Go to prefab" after creating it, to quickly edit prefab before using it
-    * This would expedite changing text to be more general
+    * This would expedite changing text to be more generic
 * Make Sitecore 9 compatible
     * Implement Sitecore 9 dynamic placeholder support
 
