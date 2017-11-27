@@ -1,6 +1,6 @@
 Welcome to the Community.Foundation.Prefabs wiki!
 
 Wiki includes:
-* Sxa Prefabs Demo
-* General Prefabs Demo
+* [Sxa Prefabs Demo](https://github.com/digitalParkour/Community.Foundation.Prefabs/wiki/Demo-%E2%80%90-Sxa-Prefabs)
+* [General Prefabs Demo](https://github.com/digitalParkour/Community.Foundation.Prefabs/wiki/Demo-%E2%80%90-General-Prefabs-(non%E2%80%90sxa))
 * Roadmap considerations
