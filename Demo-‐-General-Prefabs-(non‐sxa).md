@@ -1,3 +1,5 @@
+Below are screenshots to demonstrate how to make and use prefabs for general usage (non-sxa implementations).
+
 # Experience Editor
 Steps to make a new prefab using Experience Editor:
 
