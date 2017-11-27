@@ -1,25 +1,24 @@
 # Experience Editor
 Steps to make a new prefab using Experience Editor:
-
-![EE - Make Prefab](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ee-make-prefab.png)
+[![EE - Make Prefab](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ee-make-prefab.png)](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ee-make-prefab.png)
 
 Steps to inject a prefab:
 
-![EE - Inject Prefab](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ee-inject-prefab.png)
+[![EE - Inject Prefab](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ee-inject-prefab.png)](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ee-inject-prefab.png)
 
 Result of inserting prefab:
 
-![EE - Prefab Result](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ee-inject-prefab-result.png)
+[![EE - Prefab Result](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ee-inject-prefab-result.png)](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ee-inject-prefab-result.png)
 
 # Content Editor
 Steps to make a new prefab using Content Editor:
 
-![CE - Make Prefab](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ce-make-prefab.png)
+[![CE - Make Prefab](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ce-make-prefab.png)](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ce-make-prefab.png)
 
 Steps to inject a prefab:
 
-![CE - Inject Prefab](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ce-inject-prefab.png)
+[![CE - Inject Prefab](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ce-inject-prefab.png)](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ce-inject-prefab.png)
 
 Result of inserting prefab:
 
-![CE - Prefab Result](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ce-inject-prefab-result.png)
+[![CE - Prefab Result](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ce-inject-prefab-result.png)](https://raw.githubusercontent.com/digitalParkour/Community.Foundation.Prefabs/master/releases/Screenshots-1.0/sxa-ce-inject-prefab-result.png)
