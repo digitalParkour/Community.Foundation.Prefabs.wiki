@@ -1,4 +1,4 @@
-Below are screenshot to demonstrate how to make and use prefabs with Experience Editor and Content Editor.
+Below are screenshots to demonstrate how to make and use prefabs with Experience Editor and Content Editor.
 This demo shows the SXA support.
 
 # Experience Editor
